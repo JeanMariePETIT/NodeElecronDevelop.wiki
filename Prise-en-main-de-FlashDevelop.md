@@ -1,0 +1,14 @@
+# Flash Develop
+Première étape, évidemment : installer le logiciel FlashDevelop. !
+
+[Logo du logiciel](http://www.flashdevelop.org/community/styles/avalonfd/imageset/site_logo.png) 
+
+Cette étape est assez simple car elle est entièrement automatisée. Ensuite viendront les réglages fins. 
+Il suffit de se rendre ici, de [télécharger la dernière version](http://www.flashdevelop.org/), et de suivre les instructions d'installation.
+# Les logiciels associés
+Trois choses seront nécessaires pour utiliser correctement FD : 
+* JAVA installé et à jour 
+* Un compte GitHub. Ce second élément n'est pas obligatoire, mais il me permet de rajouter une corde (et une explication) à mon arc... Et on va vite en avoir besoin !
+* Le logiciel aura enfin besoin de variables d'environnement.
+ 
+Nous travaillerons sur tous ces éléments, en les expliquant de façon claire et progressivement.
